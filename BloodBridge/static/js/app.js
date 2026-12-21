@@ -1,0 +1,1 @@
+const role=document.getElementById("role");const donorFields=document.getElementById("donor-fields");function toggleDonor(){if(role&&donorFields)donorFields.style.display=role.value==="donor"?"block":"none"}if(role){role.addEventListener("change",toggleDonor);toggleDonor()}
